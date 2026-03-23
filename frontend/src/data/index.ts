@@ -1,0 +1,148 @@
+import type { Session, GameEvent } from '@/types';
+
+// Real venue coordinates for every session
+export const SESSIONS: Session[] = [
+  {
+    id: '1',
+    image: 'https://images.unsplash.com/photo-1762025744151-4bd3b166b271?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Basketball Skills Training',
+    location: 'Manhattan Sports Center',
+    lat: 40.7549,  lng: -73.9840,   // Midtown Manhattan
+    time: 'Mon, Wed, Fri - 6:00 PM',
+    coach: 'Coach Marcus Johnson',
+    skillLevel: 'Intermediate',
+    environment: 'Indoor',
+    price: '$45/session', priceNum: 45,
+    verified: true, sport: 'Basketball',
+  },
+  {
+    id: '2',
+    image: 'https://images.unsplash.com/photo-1758346509692-1bf789ac46ff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Tennis Elite Coaching',
+    location: 'Central Park Tennis Courts',
+    lat: 40.7952,  lng: -73.9568,   // Central Park
+    time: 'Tue, Thu - 4:00 PM',
+    coach: 'Coach Sarah Williams',
+    skillLevel: 'Advanced',
+    environment: 'Outdoor',
+    price: '$65/session', priceNum: 65,
+    verified: true, sport: 'Tennis',
+  },
+  {
+    id: '3',
+    image: 'https://images.unsplash.com/photo-1603508434829-7c4282d74483?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Soccer Practice Sessions',
+    location: 'Brooklyn Athletic Field',
+    lat: 40.6782,  lng: -73.9442,   // Brooklyn
+    time: 'Sat, Sun - 10:00 AM',
+    coach: 'Coach David Martinez',
+    skillLevel: 'Beginner',
+    environment: 'Outdoor',
+    price: '$35/session', priceNum: 35,
+    verified: false, sport: 'Soccer',
+  },
+  {
+    id: '4',
+    image: 'https://images.unsplash.com/photo-1768576544627-c0a7149d0c5b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Swimming Technique Class',
+    location: 'Queens Aquatic Center',
+    lat: 40.7282,  lng: -73.7949,   // Queens
+    time: 'Daily - 7:00 AM',
+    coach: 'Coach Emily Chen',
+    skillLevel: 'All Levels',
+    environment: 'Indoor',
+    price: '$40/session', priceNum: 40,
+    verified: true, sport: 'Swimming',
+  },
+  {
+    id: '5',
+    image: 'https://images.unsplash.com/photo-1671581081519-321ab53e0dac?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Yoga & Flexibility',
+    location: 'Downtown Wellness Studio',
+    lat: 40.7127,  lng: -74.0059,   // Lower Manhattan
+    time: 'Mon-Fri - 8:00 AM',
+    coach: 'Coach Lisa Anderson',
+    skillLevel: 'Beginner',
+    environment: 'Indoor',
+    price: '$30/session', priceNum: 30,
+    verified: false, sport: 'Yoga',
+  },
+  {
+    id: '6',
+    image: 'https://images.unsplash.com/photo-1570456717698-41ac2f7157bb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Boxing Fundamentals',
+    location: 'Urban Fight Club',
+    lat: 40.7589,  lng: -73.9851,   // Hell's Kitchen
+    time: 'Tue, Thu, Sat - 5:00 PM',
+    coach: 'Coach Mike Rodriguez',
+    skillLevel: 'Pro',
+    environment: 'Indoor',
+    price: '$55/session', priceNum: 55,
+    verified: true, sport: 'Boxing',
+  },
+  {
+    id: '7',
+    image: 'https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Marathon Training Program',
+    location: 'Riverside Running Track',
+    lat: 40.8007,  lng: -73.9696,   // Riverside Park
+    time: 'Mon, Wed, Sat - 7:00 AM',
+    coach: 'Coach Alex Turner',
+    skillLevel: 'Intermediate',
+    environment: 'Outdoor',
+    price: '$50/session', priceNum: 50,
+    verified: true, sport: 'Running',
+  },
+  {
+    id: '8',
+    image: 'https://images.unsplash.com/photo-1544717305-2782549b5136?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Advanced Tennis Drills',
+    location: 'Brooklyn Tennis Club',
+    lat: 40.6501,  lng: -73.9496,   // South Brooklyn
+    time: 'Mon, Fri - 6:00 PM',
+    coach: 'Coach James Park',
+    skillLevel: 'Advanced',
+    environment: 'Indoor',
+    price: '$70/session', priceNum: 70,
+    verified: true, sport: 'Tennis',
+  },
+];
+
+export const EVENTS: GameEvent[] = [
+  {
+    id: '1',
+    image: 'https://images.unsplash.com/photo-1765914448171-bcbb56e0a7d0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'NYC Spring Marathon',
+    date: 'Apr 15, 2026', countdown: '23 days away', daysAway: 23,
+    category: 'Marathon',
+    description: 'Join thousands of runners in the iconic NYC Spring Marathon. A certified 26.2-mile course through all five boroughs.',
+    location: 'Central Park, New York', participants: 12000,
+  },
+  {
+    id: '2',
+    image: 'https://images.unsplash.com/photo-1753516231269-2a676b28f6fc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Coast to Coast Cycling Race',
+    date: 'May 2, 2026', countdown: '40 days away', daysAway: 40,
+    category: 'Cycling',
+    description: 'A stunning multi-day cycling race from the Atlantic to the Pacific.',
+    location: 'New York to Los Angeles', participants: 450,
+  },
+  {
+    id: '3',
+    image: 'https://images.unsplash.com/photo-1764050359179-517599dab87b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Summer Basketball Tournament',
+    date: 'Jun 10, 2026', countdown: '79 days away', daysAway: 79,
+    category: 'Tournament',
+    description: 'Elite 3-on-3 and 5-on-5 basketball tournament with teams from across the country.',
+    location: 'Madison Square Garden, NYC', participants: 640,
+  },
+  {
+    id: '4',
+    image: 'https://images.unsplash.com/photo-1691675996849-78a298efe96a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&w=800',
+    title: 'Track & Field Championship',
+    date: 'Jul 5, 2026', countdown: '104 days away', daysAway: 104,
+    category: 'Championship',
+    description: 'The premier track and field championship featuring sprints, jumps, throws and long-distance events.',
+    location: 'Olympic Stadium, Chicago', participants: 890,
+  },
+];

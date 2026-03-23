@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap');
+
+@layer base {
+  *, *::before, *::after { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    @apply bg-black-base text-white-primary font-sans antialiased;
+    font-size: 16px;
+  }
+
+  ::-webkit-scrollbar { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-grey-surface; }
+  ::-webkit-scrollbar-thumb { @apply bg-grey-border rounded-full; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-grey-muted; }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar { display: none; }
+
+  .section-pad   { @apply px-20 py-16; }
+  .max-content   { @apply max-w-[1440px] mx-auto; }
+}

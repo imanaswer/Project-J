@@ -1,0 +1,7 @@
+{
+  "/events/[id]/page": "app/events/[id]/page.js",
+  "/page": "app/page.js",
+  "/sessions/page": "app/sessions/page.js",
+  "/events/page": "app/events/page.js",
+  "/signin/page": "app/signin/page.js"
+}
